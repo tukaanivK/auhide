@@ -1,4 +1,4 @@
-# menter_ehime
+# redeqo
 
 [![NPM](https://nodei.co/npm/codingoob.png)](https://nodei.co/npm/codingoob/)
 
