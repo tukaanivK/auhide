@@ -1,4 +1,4 @@
-# mana-kadai
+# Tech_SphericalProjection
 
 [![NPM](https://nodei.co/npm/codingoob.png)](https://nodei.co/npm/codingoob/)
 
