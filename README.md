@@ -1,4 +1,4 @@
-# doodle
+# dsNonprofits
 
 [![NPM](https://nodei.co/npm/codingoob.png)](https://nodei.co/npm/codingoob/)
 
