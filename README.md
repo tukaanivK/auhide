@@ -1,4 +1,4 @@
-# doodle
+# auhide
 
 [![NPM](https://nodei.co/npm/codingoob.png)](https://nodei.co/npm/codingoob/)
 
