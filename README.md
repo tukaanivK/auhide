@@ -1,4 +1,4 @@
-# literates
+# mana-kadai
 
 [![NPM](https://nodei.co/npm/codingoob.png)](https://nodei.co/npm/codingoob/)
 
